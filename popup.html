@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <style>
+    body { font: 14px system-ui, sans-serif; margin: 10px; min-width: 280px; }
+    .row { margin: 10px 0; }
+    input[type="text"] { width: 140px; }
+    table { width:100%; border-collapse: collapse; }
+    th, td { padding: 4px 6px; border-bottom: 1px solid #eee; }
+    .right { text-align: right; }
+    button { cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="row">
+    <label><input type="checkbox" id="enabled"> Prefer my domains</label>
+  </div>
+  <div class="row">
+    <table id="rules">
+      <thead><tr><th>Domain</th><th class="right">Weight</th><th></th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <div class="row">
+    <input id="domain" type="text" placeholder="example.com" />
+    <input id="weight" type="number" placeholder="10" min="1" step="1" style="width:70px" />
+    <button id="add">Add</button>
+  </div>
+  <div class="row" style="font-size:12px;color:#666;">
+    Tip: weight = priority boost (higher floats up more). Subdomains are included.
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
